@@ -32,3 +32,6 @@ The dashboard presents information through interactive visualizations to make th
 **Sudarshan Deshmukh**
 
 [GitHub](https://github.com/Sudu7781)
+## 📸 Dashboard Preview
+
+![Netflix Dashboard](Netflix-Dashboard.png)
